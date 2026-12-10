@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 2026 新緑
-tags: ["2026"]
+tags: ["日記"]
 mathjax: true
 ---
 

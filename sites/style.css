@@ -34,7 +34,7 @@ img { max-width: 100%; height: auto; }
 .nav a { color: var(--sub); text-decoration: none; }
 .nav a:hover { color: var(--brown); }
 .nav a[aria-current="page"] {
-  color: var(--brown); font-weight: 700;
+  color: #000; font-weight: 700;
   text-decoration: underline; text-decoration-color: var(--moss); text-decoration-thickness: 3px; text-underline-offset: 7px;
 }
 
@@ -132,26 +132,27 @@ img { max-width: 100%; height: auto; }
 }
 
 /* project：このページだけ少しポップに。色つきのカードを少し傾けて並べる */
-.cards { margin: 0; padding: 48px 0 16px; border-top: 1px solid var(--ink); list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; }
+.cards { margin: 0; padding: 48px 0 16px; border-top: 1px solid var(--ink); list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 260px)); gap: 28px; }
 .cards li { display: flex; }
 .cards li:nth-child(odd) { rotate: -1.2deg; }
 .cards li:nth-child(even) { rotate: 1.2deg; }
 .cards a {
-  position: relative; overflow: hidden; width: 100%; min-height: 300px; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 10px;
-  padding: 28px; border: 3px solid #1F1B16; border-radius: 24px; background: var(--card); color: var(--card-text); text-decoration: none;
+  position: relative; overflow: hidden; width: 100%; min-height: 220px; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 8px;
+  padding: 20px; border: 3px solid #1F1B16; border-radius: 18px; background: var(--card); color: var(--card-text); text-decoration: none;
   box-shadow: 8px 8px 0 #1F1B16; transition: translate .15s, box-shadow .15s;
 }
 .cards a:hover { color: var(--card-text); translate: -3px -3px; box-shadow: 11px 11px 0 #1F1B16; }
 .cards a:active { translate: 6px 6px; box-shadow: 2px 2px 0 #1F1B16; }
 .card-mark {
-  position: absolute; top: 20px; right: 20px; width: 110px; height: 110px; display: grid; place-items: center;
-  border: 3px solid #1F1B16; border-radius: 50%; background: var(--white); color: #1F1B16; font-size: 56px; font-weight: 700; rotate: 8deg; transition: rotate .2s;
+  position: absolute; top: 16px; right: 16px; width: 64px; height: 64px; display: grid; place-items: center;
+  border: 3px solid #1F1B16; border-radius: 50%; background: var(--white); color: #1F1B16; font-size: 32px; font-weight: 700; rotate: 8deg; transition: rotate .2s;
 }
 .cards a:hover .card-mark { rotate: -8deg; }
-.card-name { margin-top: 130px; font-size: 36px; font-weight: 700; line-height: 1.3; }
-.card-copy { font-size: 15px; font-weight: 500; line-height: 1.8; }
-.card-go { margin-top: 8px; padding: 8px 18px; border-radius: 999px; background: #1F1B16; color: var(--white); font-size: 13px; font-weight: 700; }
+.card-name { margin-top: 68px; font-size: 26px; font-weight: 700; line-height: 1.3; }
+.card-copy { font-size: 13px; font-weight: 500; line-height: 1.8; }
+.card-go { margin-top: 6px; padding: 6px 14px; border-radius: 999px; background: #1F1B16; color: var(--white); font-size: 12px; font-weight: 700; }
 @media (prefers-reduced-motion: reduce) { .cards a, .card-mark { transition: none; } }
+@media (max-width: 640px) { .cards { justify-content: center; } }
 
 /* トップ：控えめに。余白と文字の大きさだけで組む */
 .masthead { display: flex; justify-content: space-between; align-items: flex-start; gap: 32px; padding: 112px 0 96px; }

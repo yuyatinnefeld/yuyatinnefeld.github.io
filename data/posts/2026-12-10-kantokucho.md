@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 監督帳
-tags: ["映画"]
+tags: ["Project"]
 mathjax: true
 ---
 

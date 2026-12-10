@@ -82,8 +82,10 @@ img { max-width: 100%; height: auto; }
 .prose th { border-bottom-color: var(--moss); }
 .prose blockquote { margin: 16px 0; padding-left: 16px; border-left: 1px solid var(--hair); color: var(--muted); }
 .prose pre { overflow-x: auto; padding: 12px; background: var(--moss-wash); }
-.prose a.button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border-radius: 999px; background: var(--brown); color: var(--white); font-family: var(--sans); font-size: 14px; font-weight: 700; text-decoration: none; }
-.prose a.button:hover { opacity: .88; }
+.prose a.button { display: inline-flex; align-items: center; gap: 16px; min-height: 44px; margin-top: 24px; padding: 0 20px; border: 1px solid #c9c6c0; color: #333; font-size: 14px; letter-spacing: .1em; text-decoration: none; transition: border-color .3s, color .3s; }
+.prose a.button:hover { border-color: #333; color: #000; }
+.prose a.button span { transition: translate .3s; }
+.prose a.button:hover span { translate: 4px -4px; }
 
 /* タグ */
 .tags { margin: 32px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
@@ -176,14 +178,14 @@ img { max-width: 100%; height: auto; }
 
 /* 言語の切り替え。ほかのサイトと同じく JP・EN。PC は丸いまとまりで右端、スマホは切り替え先だけ */
 .lang { display: inline-flex; }
-.nav .lang a { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; padding: 4px 8px; font-weight: 700; color: var(--brown); text-decoration: none; }
+.nav .lang a { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; padding: 4px 8px; font-weight: 400; color: #777; text-decoration: none; }
 @media (min-width: 641px) {
-  .lang { margin-left: auto; overflow: hidden; border: 1.5px solid var(--moss); border-radius: 999px; }
-  .nav .lang a[aria-current] { background: var(--moss); color: var(--white); }
+  .lang { margin-left: auto; overflow: hidden; border: 1px solid #c9c6c0; border-radius: 999px; }
+  .nav .lang a[aria-current] { background: #e4e1db; color: #222; }
 }
 @media (max-width: 640px) {
   .nav .lang a[aria-current] { display: none; }
-  .nav .lang a { min-height: 44px; border: 1.5px solid var(--moss); border-radius: 999px; }
+  .nav .lang a { min-height: 44px; border: 1px solid #c9c6c0; border-radius: 999px; }
 }
 
 /* 英語版：一言は横書きで見出しの下に。行間は英文に合わせる */

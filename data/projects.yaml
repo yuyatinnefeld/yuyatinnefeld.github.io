@@ -1,0 +1,18 @@
+# project ページに左から並ぶ。mark は大きく出す一文字、color はカードの色、text はその上の文字色。_en は英語版
+- name: 監督帳
+  name_en: Kantokucho
+  url: https://kantokucho.com
+  url_en: https://kantokucho.com/en/
+  copy: 好きな監督にも、好きな監督がいた。系譜を知ると、作風が見えてくる。
+  copy_en: The directors you love had directors they loved. Know the lineage and the style comes into view.
+  mark: 監
+  color: "#4A9C66"
+  text: "#1F1B16"
+- name: 映画帳
+  name_en: Eigacho
+  url: https://eigacho.com
+  copy: デュッセルドルフに住む自分が映画を観に行くために、勝手につけている帳面。
+  copy_en: A notebook I keep in Düsseldorf, just for my own trips to the cinema.
+  mark: 映
+  color: "#FFC93C"
+  text: "#1F1B16"

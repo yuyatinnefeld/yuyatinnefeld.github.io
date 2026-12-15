@@ -131,28 +131,20 @@ img { max-width: 100%; height: auto; }
   .toc-go { grid-column: 2; grid-row: 1 / span 2; }
 }
 
-/* project：このページだけ少しポップに。色つきのカードを少し傾けて並べる */
-.cards { margin: 0; padding: 48px 0 16px; border-top: 1px solid var(--ink); list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 260px)); gap: 28px; }
-.cards li { display: flex; }
-.cards li:nth-child(odd) { rotate: -1.2deg; }
-.cards li:nth-child(even) { rotate: 1.2deg; }
+/* project：投稿一覧と同じ文法。色は左の小さな四角だけ */
+.cards { margin: 0; padding: 0; border-top: 1px solid var(--ink); list-style: none; }
 .cards a {
-  position: relative; overflow: hidden; width: 100%; min-height: 220px; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 8px;
-  padding: 20px; border: 3px solid #1F1B16; border-radius: 18px; background: var(--card); color: var(--card-text); text-decoration: none;
-  box-shadow: 8px 8px 0 #1F1B16; transition: translate .15s, box-shadow .15s;
+  display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 4px 24px; align-items: center;
+  padding: 24px 8px 24px 0; border-bottom: 1px solid var(--hair); color: var(--ink); text-decoration: none; transition: padding .25s;
 }
-.cards a:hover { color: var(--card-text); translate: -3px -3px; box-shadow: 11px 11px 0 #1F1B16; }
-.cards a:active { translate: 6px 6px; box-shadow: 2px 2px 0 #1F1B16; }
-.card-mark {
-  position: absolute; top: 16px; right: 16px; width: 64px; height: 64px; display: grid; place-items: center;
-  border: 3px solid #1F1B16; border-radius: 50%; background: var(--white); color: #1F1B16; font-size: 32px; font-weight: 700; rotate: 8deg; transition: rotate .2s;
-}
-.cards a:hover .card-mark { rotate: -8deg; }
-.card-name { margin-top: 68px; font-size: 26px; font-weight: 700; line-height: 1.3; }
-.card-copy { font-size: 13px; font-weight: 500; line-height: 1.8; }
-.card-go { margin-top: 6px; padding: 6px 14px; border-radius: 999px; background: #1F1B16; color: var(--white); font-size: 12px; font-weight: 700; }
-@media (prefers-reduced-motion: reduce) { .cards a, .card-mark { transition: none; } }
-@media (max-width: 640px) { .cards { justify-content: center; } }
+.cards a:hover { padding-left: 12px; color: var(--ink); }
+.card-mark { grid-row: 1 / span 2; width: 44px; height: 44px; display: grid; place-items: center; background: var(--card); color: var(--card-text); font-size: 20px; font-weight: 700; }
+.card-name { font-family: var(--serif); font-size: 24px; line-height: 1.4; transition: color .3s; }
+.cards a:hover .card-name { color: var(--brown); }
+.card-copy { grid-column: 2; font-size: 13px; color: var(--sub); }
+.card-go { grid-column: 3; grid-row: 1 / span 2; font-size: 13px; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .cards a, .card-name { transition: none; } }
+@media (max-width: 560px) { .cards a { grid-template-columns: 44px minmax(0, 1fr); } .card-go { display: none; } }
 
 /* トップ：控えめに。余白と文字の大きさだけで組む */
 .masthead { display: flex; justify-content: space-between; align-items: flex-start; gap: 32px; padding: 112px 0 96px; }

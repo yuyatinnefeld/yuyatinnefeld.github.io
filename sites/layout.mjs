@@ -13,8 +13,8 @@ const T = {
 // [キー, 表示, リンク先]
 const NAV = [
   ['home', SITE, '/'],
-  ['about', 'about', '/aboutme/'],
   ['project', 'project', '/project/'],
+  ['about', 'about', '/aboutme/'],
 ];
 const SITEMAP = [
   ...NAV.slice(1),
